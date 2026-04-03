@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treinador de Duelo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">MD</div>
+        <div>
+          <h1>TREINADOR DE DUELO</h1>
+          <p>Quiz Interativo • Aprenda jogando</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <span>INÍCIO</span>
+        <span>COMO JOGAR</span>
+        <span>SOBRE</span>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="left">
+        <div class="status">
+          <span class="pill" id="modeText">BÁSICO • CONDIÇÃO</span>
+          <span class="count" id="countText">Cenário 1 de 3</span>
+        </div>
+
+        <div class="card-frame">
+          <img src="assets/cards/ruptura_tatica.png" alt="Ruptura Tática">
+        </div>
+
+        <div class="card-info">
+          <h3>📖 LEMBRETE DA CARTA</h3>
+          <p>
+            <span class="cond">Se seu oponente controlar um monstro:</span>
+            <span class="cost"> descarte 1 carta;</span>
+            <span class="effect"> destrua 1 carta no campo.</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="right">
+        <div class="question-head">
+          <div class="icon">?</div>
+          <div>
+            <h2 id="questionText">POSSO ATIVAR ESTA CARTA?</h2>
+            <p id="descText">Observe a situação e leia a carta com atenção.</p>
+          </div>
+        </div>
+
+        <div class="scenario-title">SITUAÇÃO DO DUELO</div>
+        <div class="scenario-box">
+          <img id="scenarioImage" src="" alt="Situação do duelo">
+          <div class="scenario-note" id="scenarioNote"></div>
+        </div>
+
+        <div class="answer-label">SUA RESPOSTA:</div>
+        <div class="buttons" id="buttonsWrap"></div>
+
+        <button class="toggle" id="toggleBtn">👁 VER EXPLICAÇÃO</button>
+        <div class="explanation" id="explanationBox">
+          <h3 id="feedbackTitle">Explicação</h3>
+          <p id="feedbackText">Escolha uma resposta para ver a explicação.</p>
+        </div>
+
+        <div class="actions">
+          <button class="secondary" id="restartBtn">REINICIAR</button>
+          <button class="primary" id="nextBtn" disabled>PRÓXIMA</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
